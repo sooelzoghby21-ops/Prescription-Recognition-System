@@ -1,0 +1,91 @@
+# # Dependencies
+# node_modules/
+# __pycache__/
+# *.pyc
+# *.pyo
+# *.pyd
+# .Python
+
+# # Model files
+# ml/models/*.h5
+# ml/models/*.pkl
+# ml/models/*.pth
+# ml/models/*.savedmodel
+# ml/models/*/
+
+# # Uploads
+# uploads/
+# *.png
+# *.jpg
+# *.jpeg
+# *.gif
+
+# # Environment
+# .env
+# .env.local
+# .venv
+# env/
+# venv/
+
+# # IDE
+# .vscode/
+# .idea/
+# *.swp
+# *.swo
+
+# # OS
+# .DS_Store
+# Thumbs.db
+
+# # Logs
+# *.log
+# logs/
+
+# # Temporary files
+# tmp/
+# temp/
+
+
+
+# Node.js dependencies
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Unused model checkpoint
+ml/models/best_model.h5
+
+# Uploads
+backend/uploads/
+
+# Environment variables
+.env
+.env.local
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
